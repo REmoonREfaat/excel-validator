@@ -1,0 +1,6 @@
+@ExcelValidator_HostAddress = http://localhost:5222
+
+GET {{ExcelValidator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
